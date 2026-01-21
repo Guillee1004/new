@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Procesos\manGestionarMembresias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Mantenimientos\ManNivelAcceso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Mantenimientos\ManTipoClubs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Mantenimientos\ManTipoSocio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Mantenimientos\RegistroClub.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Procesos\GestionAccesoClub.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Procesos\RegistrarSocio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
